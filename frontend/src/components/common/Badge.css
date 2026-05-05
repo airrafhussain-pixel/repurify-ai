@@ -1,0 +1,24 @@
+.badge {
+  display:inline-flex; align-items:center; gap:5px;
+  font-family:var(--font-body); font-weight:600; letter-spacing:0.04em;
+  border-radius:var(--radius-full); border:1px solid transparent;
+}
+.badge--sm { font-size:10px; padding:2px 8px; }
+.badge--md { font-size:11px; padding:3px 10px; }
+.badge--lg { font-size:12px; padding:4px 12px; }
+
+.badge__dot { width:6px; height:6px; border-radius:50%; background:currentColor; flex-shrink:0; }
+
+.badge--default  { background:var(--bg-overlay);       color:var(--text-secondary); border-color:var(--border); }
+.badge--accent   { background:var(--accent-subtle);     color:var(--accent);         border-color:var(--border-active); }
+.badge--green    { background:var(--green-subtle);      color:var(--green); }
+.badge--amber    { background:var(--amber-subtle);      color:var(--amber); }
+.badge--red      { background:var(--red-subtle);        color:var(--red); }
+.badge--blue     { background:var(--blue-subtle);       color:var(--blue); }
+.badge--purple   { background:var(--purple-subtle);     color:var(--purple); }
+
+.badge--linkedin       { background:rgba(0,119,181,0.12); color:#60a5fa; }
+.badge--twitter_thread { background:rgba(29,161,242,0.12); color:#60d4fa; }
+.badge--newsletter     { background:var(--amber-subtle);   color:var(--amber); }
+.badge--blog_summary   { background:var(--green-subtle);   color:var(--green); }
+.badge--hook           { background:var(--purple-subtle);  color:var(--purple); }

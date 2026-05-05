@@ -1,0 +1,18 @@
+.textarea-wrap { display:flex; flex-direction:column; gap:7px; }
+.textarea-wrap__label { font-size:12px; font-weight:600; color:var(--text-secondary); letter-spacing:0.06em; text-transform:uppercase; }
+.textarea-wrap__req   { color:var(--accent); margin-left:3px; }
+
+.textarea-wrap__input {
+  width:100%; padding:14px 16px;
+  background:var(--bg-elevated); border:1px solid var(--border);
+  border-radius:var(--radius-md); color:var(--text-primary);
+  font-size:14px; line-height:1.7; font-family:var(--font-body);
+  resize:vertical; min-height:160px;
+  transition:border-color 0.15s, box-shadow 0.15s;
+}
+.textarea-wrap__input::placeholder { color:var(--text-muted); }
+.textarea-wrap__input:hover  { border-color:var(--border-hover); }
+.textarea-wrap__input:focus  { outline:none; border-color:var(--accent); box-shadow:0 0 0 3px var(--accent-subtle); }
+.textarea-wrap__input--error { border-color:var(--red); }
+.textarea-wrap__error  { font-size:12px; color:var(--red); }
+.textarea-wrap__helper { font-size:12px; color:var(--text-muted); }

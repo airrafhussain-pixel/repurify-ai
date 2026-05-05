@@ -1,0 +1,48 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: var(--font-body);
+  font-weight: 500;
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+  transition: background 0.15s, color 0.15s, border-color 0.15s, box-shadow 0.15s, transform 0.1s;
+  white-space: nowrap;
+  position: relative;
+  letter-spacing: 0.01em;
+}
+.btn:active:not(:disabled) { transform: scale(0.975); }
+.btn:disabled { opacity: 0.4; cursor: not-allowed; }
+
+.btn--sm { height: 32px; padding: 0 14px; font-size: 13px; border-radius: var(--radius-sm); }
+.btn--md { height: 40px; padding: 0 20px; font-size: 14px; }
+.btn--lg { height: 48px; padding: 0 28px; font-size: 15px; border-radius: var(--radius-lg); }
+.btn--full { width: 100%; }
+
+.btn--primary { background: var(--accent); color: #fff; }
+.btn--primary:hover:not(:disabled) { background: var(--accent-hover); box-shadow: var(--shadow-accent); }
+
+.btn--secondary { background: var(--bg-elevated); color: var(--text-primary); border-color: var(--border); }
+.btn--secondary:hover:not(:disabled) { border-color: var(--border-hover); background: var(--bg-overlay); }
+
+.btn--ghost { background: transparent; color: var(--text-secondary); }
+.btn--ghost:hover:not(:disabled) { background: var(--bg-elevated); color: var(--text-primary); }
+
+.btn--danger { background: var(--red-subtle); color: var(--red); border-color: rgba(248,113,113,0.2); }
+.btn--danger:hover:not(:disabled) { background: rgba(248,113,113,0.18); }
+
+.btn--outline { background: transparent; color: var(--accent); border-color: var(--border-active); }
+.btn--outline:hover:not(:disabled) { background: var(--accent-subtle); }
+
+.btn--loading { pointer-events: none; }
+.btn__spinner {
+  position: absolute;
+  width: 15px; height: 15px;
+  border: 1.5px solid rgba(255,255,255,0.25);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: spin 0.6s linear infinite;
+}
+.btn__label--hidden { visibility: hidden; }
+.btn__icon { display: flex; align-items: center; font-size: 15px; }
